@@ -1,0 +1,16 @@
+-- return function()
+--   local group = vim.api.nvim_create_augroup("TerminalEscapeFix", { clear = true })
+--   vim.api.nvim_create_autocmd("FileType", {
+--     pattern = "toggleterm",
+--     group = group,
+--     callback = function(args)
+--       print("✅ toggleterm filetype detected in buffer " .. args.buf)
+--       vim.keymap.set("t", "<Esc>", [[<C-\><C-n>]], {
+--         buffer = args.buf,
+--         noremap = true,
+--         silent = true,
+--         desc = "Exit Terminal Mode",
+--       })
+--     end,
+--   })
+-- end
